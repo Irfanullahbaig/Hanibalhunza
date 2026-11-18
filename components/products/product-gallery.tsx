@@ -10,7 +10,6 @@ export function ProductGallery({ product }: { product: Product }) {
   const images = [product.image, ...product.gallery];
   const [active, setActive] = useState(0);
   const src = images[active];
-  const isPoster = active > 0;
 
   return (
     <div className="flex flex-col gap-3 lg:sticky lg:top-24">
@@ -18,9 +17,8 @@ export function ProductGallery({ product }: { product: Product }) {
         product={product}
         src={src}
         priority
-        fit={isPoster ? "contain" : "cover"}
         sizes="(max-width: 1024px) 100vw, 50vw"
-        className="rounded-md"
+        className="aspect-[4/5] rounded-md"
       />
       {images.length > 1 && (
         <div className="flex gap-2" role="group" aria-label="Product images">
@@ -41,7 +39,7 @@ export function ProductGallery({ product }: { product: Product }) {
                 alt=""
                 fill
                 sizes="80px"
-                className={i > 0 ? "object-contain" : "object-cover"}
+                className="object-cover"
               />
             </button>
           ))}

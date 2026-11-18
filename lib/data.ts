@@ -153,8 +153,12 @@ export const products: Product[] = [
     description:
       "Light, buttery walnut kernels from Hunza, rich in Omega-3 fatty acids. Packed without preservatives and ideal for snacking, breakfast bowls and baking.",
     category: "nuts",
-    image: "/images/products/walnuts.jpg",
-    gallery: ["/images/hunza-walnuts.jpg"],
+    image: "/images/products/walnut/card.jpg",
+    gallery: [
+      "/images/products/walnut/slate.jpg",
+      "/images/products/walnut/village.jpg",
+      "/images/products/walnut/hunza-hands.jpg",
+    ],
     variants: [
       { id: "500g", label: "500 g", price: 2399, compareAtPrice: 2799, inStock: true },
     ],
