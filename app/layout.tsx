@@ -74,6 +74,9 @@ export const metadata: Metadata = {
   alternates: {
     canonical: siteConfig.url,
   },
+  verification: {
+    google: "Ou0QYsA5aPe8q8kReTuF3dtzV9UtPxdPs0cJOurL5zE",
+  },
 };
 
 const organizationSchema = {
